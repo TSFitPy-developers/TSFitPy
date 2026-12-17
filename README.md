@@ -77,9 +77,9 @@ If you make use of the NLTE data, please acknowledge the appropriate papers for 
 - Co: [Bergemann, M. et al. 2010](https://ui.adsabs.harvard.edu/abs/2010MNRAS.401.1334B/abstract) and [Yakovleva, S.A. et al. 2020](https://www.mdpi.com/2218-2004/8/3/34)
 - Ni: [Bergemann, M. et al. 2021](https://ui.adsabs.harvard.edu/abs/2021MNRAS.508.2236B/abstract) and [Voronov, Y.V. et al. 2022](https://ui.adsabs.harvard.edu/abs/2022ApJ...926..173V/abstract)
 - Sr: [Bergemann, M. et al. 2012a](https://ui.adsabs.harvard.edu/abs/2012A%26A...546A..90B/abstract) and [Gerber, J. M. et al. 2023](https://ui.adsabs.harvard.edu/abs/2023A%26A...669A..43G/abstract)
-- Y: [Storm, N. & Bergemann M. 2023](https://ui.adsabs.harvard.edu/abs/2023MNRAS.525.3718S/abstract) and [Storm, N. et al. 2024](https://ui.adsabs.harvard.edu/abs/2024A%26A...683A.200S)
+- Y: [Storm, N. & Bergemann M. 2023](https://ui.adsabs.harvard.edu/abs/2023MNRAS.525.3718S/abstract) and [Storm, N. et al. 2024](https://scixplorer.org/abs/2024A%26A...683A.200S/abstract)
 - Ba: [Gallagher, A. et al. 2020](https://ui.adsabs.harvard.edu/abs/2020A%26A...634A..55G/abstract)
-- Eu: [Storm, N. et al. 2024](https://ui.adsabs.harvard.edu/abs/2024A%26A...683A.200S)
+- Eu: [Storm, N. et al. 2024](https://scixplorer.org/abs/2024A%26A...683A.200S/abstract)
 
 ## Quick Start
 A rapid guide to confirm that TSFitPy works, please see [extra notes](#extra-installation-info) for all linelists, model atmospheres, and NLTE data.
